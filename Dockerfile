@@ -15,7 +15,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY app.py .
 
 # Exposer le port 5000
-EXPOSE 5000
+EXPOSE 10000
 
 # Lancer l'application Flask
 CMD ["python", "app.py"]
