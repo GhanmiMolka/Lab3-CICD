@@ -8,7 +8,7 @@ app = Flask(__name__)
 # Route principale
 @app.route("/")
 def home():
-    return "Bienvenue dans mon Lab 3 - Pipeline CI/CD Docker !"
+    return "Bienvenue dans mon Lab 3 - Pipeline CI/CD Docker ok !"
 
 # Lancement de l'application sur le port fourni par Render
 if __name__ == "__main__":
